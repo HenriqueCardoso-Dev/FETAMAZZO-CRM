@@ -1,0 +1,30 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  max-width: none;
+  background-image: url(./../../assets/background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.login {
+  width: 100%;
+  place-items: center;
+}
+
+aside {
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  background-color: var(--color-white); 
+  
+}
+
+aside img{
+  height: 500px;
+  margin: 0 auto;
+}
